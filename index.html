@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free AI Tools - AiHunt Clone</title>
+<style>
+  * { 
+    box-sizing: border-box; 
+  }
+  
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #FAEEE5; /* Light peach background */
+    margin: 0;
+    padding: 0;
+    color: #111;
+  }
+  
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background-color: #FAEEE5;
+  }
+  
+  .logo {
+    font-size: 28px;
+  }
+  
+  .header-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 14px;
+  }
+  
+  .search-icon, .menu-icon {
+    font-size: 18px;
+    cursor: pointer;
+    color: #333;
+  }
+  
+  .sign-in {
+    cursor: pointer;
+    color: #333;
+    font-weight: 500;
+  }
+  
+  .btn-hunt {
+    background-color: #3FE59A; /* Green button */
+    color: #000;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  
+  .container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 10px 20px 40px 20px;
+  }
+  
+  h1 {
+    font-size: 28px;
+    margin: 10px 0 8px 0;
+    font-weight: 700;
+  }
+  
+  .subtitle {
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 25px;
+    line-height: 1.5;
+  }
+  
+  .tools-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px; /* Slight spacing between cards */
+  }
+  
+  .tool-card {
+    display: flex;
+    gap: 15px;
+    padding: 15px;
+    background-color: #FFF9F4;
+    border-radius: 6px;
+  }
+  
+  /* Highlighted card styling for ReelKite */
+  .tool-card.highlight {
+    background-color: #E4D5C7; 
+  }
+  
+  .tool-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 8px;
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    flex-shrink: 0;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  }
+  
+  .tool-content {
+    flex: 1;
+  }
+  
+  .tool-header {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 4px;
+  }
+  
+  .tool-title {
+    font-size: 15px;
+    font-weight: 600;
+  }
+  
+  .verified-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .verified-icon svg {
+    width: 14px;
+    height: 14px;
+    stroke: #3FE59A;
+  }
+  
+  .tool-desc {
+    font-size: 13px;
+    color: #444;
+    margin: 0 0 10px 0;
+    line-height: 1.4;
+  }
+  
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  
+  .tag {
+    font-size: 10px;
+    background-color: #EADCD1;
+    color: #4A3A31;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-weight: 500;
+  }
+  
+  /* Make tags slightly darker on the highlighted card to match */
+  .tool-card.highlight .tag {
+    background-color: #D3C1B1;
+  }
+</style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">🤖</div>
+    <div class="header-right">
+      <span class="search-icon">🔍</span>
+      <span class="sign-in">Sign in</span>
+      <button class="btn-hunt">Start Hunting</button>
+      <span class="menu-icon">☰</span>
+    </div>
+  </header>
+
+  <div class="container">
+    <h1>Free AI Tools</h1>
+    <p class="subtitle">These tools are either completely free to use or have free options.</p>
+
+    <div class="tools-list">
+      
+      <div class="tool-card">
+        <div class="tool-icon">🌍</div>
+        <div class="tool-content">
+          <div class="tool-header">
+            <div class="tool-title">Remote World Jobs</div>
+            <div class="verified-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M9 12l2 2 4-4"></path></svg>
+            </div>
+          </div>
+          <p class="tool-desc">Truly 100% remote jobs worldwide</p>
+          <div class="tags">
+            <span class="tag">Productivity</span><span class="tag">Business</span><span class="tag">Aggregator</span><span class="tag">Human Resource</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tool-card">
+        <div class="tool-icon">💸</div>
+        <div class="tool-content">
+          <div class="tool-header">
+            <div class="tool-title">Reel Money</div>
+            <div class="verified-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M9 12l2 2 4-4"></path></svg>
+            </div>
+          </div>
+          <p class="tool-desc">AI-Powered UGC Videos That Sell – Create, Captivate, Cash In!</p>
+          <div class="tags">
+            <span class="tag">Video Generation</span><span class="tag">Personalized videos</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tool-card highlight">
+        <div class="tool-icon">🪁</div>
+        <div class="tool-content">
+          <div class="tool-header">
+            <div class="tool-title">ReelKite</div>
+            <div class="verified-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M9 12l2 2 4-4"></path></svg>
+            </div>
+          </div>
+          <p class="tool-desc">Generate Short Videos using AI</p>
+          <div class="tags">
+            <span class="tag">Social Media Assistant</span><span class="tag">Video Generation</span><span class="tag">Personalized videos</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tool-card">
+        <div class="tool-icon">🪝</div>
+        <div class="tool-content">
+          <div class="tool-header">
+            <div class="tool-title">Video Hooks</div>
+            <div class="verified-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M9 12l2 2 4-4"></path></svg>
+            </div>
+          </div>
+          <p class="tool-desc">Viral Video Hooks for TikTok, Instagram or Youtube shorts.</p>
+          <div class="tags">
+            <span class="tag">Marketing</span><span class="tag">Video Editing</span><span class="tag">Fun Tools</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tool-card">
+        <div class="tool-icon">🚀</div>
+        <div class="tool-content">
+          <div class="tool-header">
+            <div class="tool-title">JetSnaps</div>
+            <div class="verified-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M9 12l2 2 4-4"></path></svg>
+            </div>
+          </div>
+          <p class="tool-desc">Create Viral Short Videos on Auto-pilot!</p>
+          <div class="tags">
+            <span class="tag">Social Media Assistant</span><span class="tag">Video Generation</span><span class="tag">Personalized videos</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tool-card">
+        <div class="tool-icon">🛡️</div>
+        <div class="tool-content">
+          <div class="tool-header">
+            <div class="tool-title">Pentest Copilot</div>
+          </div>
+          <p class="tool-desc">Your Ethical Hacking Assistant: Navigate the World of Pentesting with Ease</p>
+          <div class="tags">
+            <span class="tag">Developer tools</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tool-card">
+        <div class="tool-icon">▶️</div>
+        <div class="tool-content">
+          <div class="tool-header">
+            <div class="tool-title">Tactic</div>
+          </div>
+          <p class="tool-desc">Unlock the Power of AI for Data Analysis and Automation</p>
+          <div class="tags">
+            <span class="tag">Productivity</span><span class="tag">Research</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tool-card">
+        <div class="tool-icon">🧠</div>
+        <div class="tool-content">
+          <div class="tool-header">
+            <div class="tool-title">Poddy.AI</div>
+          </div>
+          <p class="tool-desc">Poddy.ai - Your Podcast Creation Made Easy</p>
+          <div class="tags">
+            <span class="tag">Audio</span><span class="tag">Transcriber</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tool-card">
+        <div class="tool-icon">📄</div>
+        <div class="tool-content">
+          <div class="tool-header">
+            <div class="tool-title">PdfPal AI</div>
+          </div>
+          <p class="tool-desc">Unlock the Power of PDFs with AI-driven Conversations</p>
+          <div class="tags">
+            <span class="tag">Research</span><span class="tag">Personal Life Assistant</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tool-card">
+        <div class="tool-icon">🕵️</div>
+        <div class="tool-content">
+          <div class="tool-header">
+            <div class="tool-title">Debunkd</div>
+          </div>
+          <p class="tool-desc">Fact-checking for a trustworthy digital world</p>
+          <div class="tags">
+            <span class="tag">Browser Extensions</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tool-card">
+        <div class="tool-icon">🏨</div>
+        <div class="tool-content">
+          <div class="tool-header">
+            <div class="tool-title">Staypia</div>
+          </div>
+          <p class="tool-desc">Staypia - Find Incredible Hotel Discounts Worldwide</p>
+          <div class="tags">
+            <span class="tag">Personal Life Assistant</span><span class="tag">Travel</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tool-card">
+        <div class="tool-icon">🗣️</div>
+        <div class="tool-content">
+          <div class="tool-header">
+            <div class="tool-title">Talkie</div>
+          </div>
+          <p class="tool-desc">Unleash the Power of AI Conversations with Talkie!</p>
+          <div class="tags">
+            <span class="tag">Fun Tools</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tool-card">
+        <div class="tool-icon">💬</div>
+        <div class="tool-content">
+          <div class="tool-header">
+            <div class="tool-title">AIChatting</div>
+          </div>
+          <p class="tool-desc">Chat. Answer. Create. Inspire. All with AI.</p>
+          <div class="tags">
+            <span class="tag">Personal Life Assistant</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tool-card">
+        <div class="tool-icon">🪷</div>
+        <div class="tool-content">
+          <div class="tool-header">
+            <div class="tool-title">Lotus</div>
+          </div>
+          <p class="tool-desc">Talk to Lotus, Your AI Therapist</p>
+          <div class="tags">
+            <span class="tag">Healthcare</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tool-card">
+        <div class="tool-icon">🎬</div>
+        <div class="tool-content">
+          <div class="tool-header">
+            <div class="tool-title">Fliki</div>
+          </div>
+          <p class="tool-desc">Turn text into videos with AI voices</p>
+          <div class="tags">
+            <span class="tag">Video Generation</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tool-card">
+        <div class="tool-icon">✂️</div>
+        <div class="tool-content">
+          <div class="tool-header">
+            <div class="tool-title">Descript</div>
+          </div>
+          <p class="tool-desc">All-in-one video editing, as easy as a doc</p>
+          <div class="tags">
+            <span class="tag">Audio</span><span class="tag">Video Editing</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tool-card">
+        <div class="tool-icon">🎨</div>
+        <div class="tool-content">
+          <div class="tool-header">
+            <div class="tool-title">Midjourney</div>
+          </div>
+          <p class="tool-desc">Discord bot to generate beautiful images</p>
+          <div class="tags">
+            <span class="tag">Design</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tool-card">
+        <div class="tool-icon">🪄</div>
+        <div class="tool-content">
+          <div class="tool-header">
+            <div class="tool-title">MagicStudio</div>
+          </div>
+          <p class="tool-desc">A magic wand for your pictures</p>
+          <div class="tags">
+            <span class="tag">Photo Editing</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</body>
+</html>
